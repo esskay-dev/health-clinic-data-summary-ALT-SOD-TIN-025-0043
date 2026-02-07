@@ -7,7 +7,7 @@ This system simulates a clinical monitoring tool used in hospitals or health cen
 ## The program:
 
 * Loads patient data from a CSV file
-* Clea and validates health data
+* Clean and validates health data
 * Performs statistical analysis
 * Detects abnormal vital signs using IQR (Interquartile Range)
 * Classifies patient risk levels
@@ -18,9 +18,11 @@ This system simulates a clinical monitoring tool used in hospitals or health cen
 1.  Data Loading: The system reads the CSV using ```csv.DictReader```, converts values to numeric types and skip invalid rows
 
 2.  Statistical Analysis: The following are computed:
+```
 * Mean
 * Median
 * Mode
+```
 
 3.  Outlier Detection, using the IQR formula:
 ```
